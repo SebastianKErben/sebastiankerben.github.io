@@ -1,0 +1,11 @@
+---
+title: Photography
+intro: Series and single frames. More on Fotoapp.
+---
+{% assign albums = site.albums | sort: "date" | reverse %}
+{% if albums.size > 0 %}
+  {% include album-grid.html albums=albums %}
+{% else %}
+  <p class="empty">The first albums are on their way.</p>
+{% endif %}
+<p class="meta" style="margin-top:40px">More photos on <a href="{{ site.social.fotoapp }}" target="_blank" rel="noopener">Fotoapp</a> and <a href="{{ site.social.instagram }}" target="_blank" rel="noopener">Instagram</a>.</p>

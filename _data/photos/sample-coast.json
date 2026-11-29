@@ -1,0 +1,54 @@
+[
+  {
+    "file": "placeholder-01",
+    "caption": "",
+    "alt": "",
+    "src": "/assets/photos/sample-coast/placeholder-01.jpg",
+    "thumb": "/assets/photos/sample-coast/placeholder-01-thumb.jpg",
+    "width": 2400,
+    "height": 1600,
+    "thumb_width": 900,
+    "thumb_height": 600,
+    "exif": "FUJIFILM X100V",
+    "taken": null
+  },
+  {
+    "file": "placeholder-02",
+    "caption": "",
+    "alt": "",
+    "src": "/assets/photos/sample-coast/placeholder-02.jpg",
+    "thumb": "/assets/photos/sample-coast/placeholder-02-thumb.jpg",
+    "width": 1600,
+    "height": 2400,
+    "thumb_width": 600,
+    "thumb_height": 900,
+    "exif": "FUJIFILM X100V",
+    "taken": null
+  },
+  {
+    "file": "placeholder-03",
+    "caption": "",
+    "alt": "",
+    "src": "/assets/photos/sample-coast/placeholder-03.jpg",
+    "thumb": "/assets/photos/sample-coast/placeholder-03-thumb.jpg",
+    "width": 2400,
+    "height": 1600,
+    "thumb_width": 900,
+    "thumb_height": 600,
+    "exif": "FUJIFILM X100V",
+    "taken": null
+  },
+  {
+    "file": "placeholder-04",
+    "caption": "",
+    "alt": "",
+    "src": "/assets/photos/sample-coast/placeholder-04.jpg",
+    "thumb": "/assets/photos/sample-coast/placeholder-04-thumb.jpg",
+    "width": 2400,
+    "height": 1360,
+    "thumb_width": 900,
+    "thumb_height": 510,
+    "exif": "FUJIFILM X100V",
+    "taken": null
+  }
+]

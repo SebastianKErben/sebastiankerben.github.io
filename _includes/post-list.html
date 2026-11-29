@@ -1,0 +1,12 @@
+{% comment %} Usage: include post-list.html posts=site.posts {% endcomment %}
+<ol class="post-list">
+  {% for post in include.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time>
+      <span class="title">{{ post.title }}</span>
+      <span class="excerpt">{{ post.subtitle | default: post.excerpt | strip_html | truncatewords: 26 }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ol>

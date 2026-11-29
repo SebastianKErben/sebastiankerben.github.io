@@ -1,0 +1,9 @@
+---
+title: Writing
+intro: Thoughts, essays and other texts.
+---
+{% if site.posts.size > 0 %}
+  {% include post-list.html posts=site.posts %}
+{% else %}
+  <p class="empty">Nothing here yet.</p>
+{% endif %}
