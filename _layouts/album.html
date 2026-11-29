@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign photos = site.data.photos[page.slug] %}
+<div class="wrap">
+  <header class="page-head">
+    <p class="eyebrow"><a href="{{ '/photography/' | relative_url }}">Photography</a></p>
+    <h1>{{ page.title }}</h1>
+    {% if page.location or page.year %}<p class="meta">{{ page.location }}{% if page.location and page.year %} &middot; {% endif %}{{ page.year }}</p>{% endif %}
+    {% if content != "" %}<div class="lead">{{ content }}</div>{% endif %}
+  </header>
+
+  {% if photos %}
+  <ul class="gallery" data-lightbox>
+    {% for photo in photos %}
+    <li style="--ratio: {{ photo.width }} / {{ photo.height }}">
+      <a href="{{ photo.src | relative_url }}" data-width="{{ photo.width }}" data-height="{{ photo.height }}" data-caption="{{ photo.caption | escape }}" data-exif="{{ photo.exif | escape }}">
+        <img src="{{ photo.thumb | relative_url }}" alt="{{ photo.alt | default: photo.caption | default: page.title | escape }}" width="{{ photo.thumb_width }}" height="{{ photo.thumb_height }}" loading="lazy" decoding="async">
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <script src="{{ '/assets/js/lightbox.js' | relative_url }}" defer></script>
+  {% else %}
+  <p class="empty">No photos in this album yet.</p>
+  {% endif %}
+</div>

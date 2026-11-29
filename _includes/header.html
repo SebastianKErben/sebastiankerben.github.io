@@ -1,0 +1,12 @@
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}">
+    <img src="{{ '/avatar.png' | relative_url }}" alt="" width="32" height="32">
+    <span>{{ site.title }}</span>
+  </a>
+  <nav aria-label="Main">
+    {% assign path = page.url %}
+    <a href="{{ '/photography/' | relative_url }}"{% if path contains '/photography/' %} aria-current="page"{% endif %}>Photography</a>
+    <a href="{{ '/writing/' | relative_url }}"{% if path contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+  </nav>
+</header>

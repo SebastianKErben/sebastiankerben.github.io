@@ -1,0 +1,46 @@
+title: Sebastian K. Erben
+description: Photography and writing by Sebastian K. Erben.
+url: https://sebastiankerben.com
+baseurl: ""
+lang: en
+theme: null   # no GitHub Pages default theme; all styles are in assets/css
+author:
+  name: Sebastian K. Erben
+logo: /avatar.png
+
+# Profiles shown in the footer
+social:
+  instagram: https://www.instagram.com/sebastian.k.erben/
+  fotoapp: https://the.fotoapp.co/sebastian.erben
+
+permalink: /writing/:title/
+timezone: Europe/Berlin
+
+collections:
+  albums:
+    output: true
+    permalink: /photography/:name/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: albums }
+    values: { layout: album }
+  - scope: { path: "" }
+    values: { layout: page }
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: writing/feed.xml
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts/
+  - vendor/
+  - .venv/
