@@ -124,6 +124,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -.02em; margin: 0; }
   align-items: center;
 }
 @media (min-width: 720px) { .hero { grid-template-columns: auto 1fr; gap: 48px; padding: 88px 0 104px; } }
+.hero picture { display: block; }
 .hero .avatar {
   width: 168px; height: 168px;
   border-radius: 50%;

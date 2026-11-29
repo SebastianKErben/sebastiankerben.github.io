@@ -4,7 +4,10 @@ title: Photography & Writing
 ---
 <div class="wrap">
   <section class="hero">
-    <img class="avatar" src="{{ '/avatar.png' | relative_url }}" alt="Pixel art portrait of Sebastian K. Erben" width="168" height="168">
+    <picture>
+      <source srcset="{{ '/avatar.gif' | relative_url }}" media="(prefers-reduced-motion: no-preference)">
+      <img class="avatar" src="{{ '/avatar.png' | relative_url }}" alt="Pixel art portrait of Sebastian K. Erben" width="168" height="168">
+    </picture>
     <div>
       <p class="eyebrow">Photography &amp; Writing</p>
       <h1>{{ site.author.name }}</h1>
