@@ -1,3 +1,27 @@
+/* ---------- Fonts ----------
+   Self-hosted, latin subset. All SIL Open Font License 1.1,
+   license texts next to the files in /assets/fonts/. */
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("../fonts/schibsted-grotesk.woff2") format("woff2");
+  font-weight: 400 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("../fonts/newsreader.woff2") format("woff2");
+  font-weight: 400 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("../fonts/newsreader-italic.woff2") format("woff2");
+  font-weight: 400 600; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jetbrains-mono.woff2") format("woff2");
+  font-weight: 400 500; font-style: normal; font-display: swap;
+}
+
 /* ---------- Tokens ---------- */
 :root {
   --bg: #121212;
@@ -7,9 +31,9 @@
   --muted: #8f8a85;
   --accent: #d0402a;
   --line: #2a2a2a;
-  --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --serif: "Iowan Old Style", Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
-  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --sans: "Schibsted Grotesk", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Newsreader", "Iowan Old Style", Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --wrap: 1180px;
   --narrow: 680px;
   --gutter: 16px;
@@ -47,7 +71,7 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
 a:hover { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-h1, h2, h3 { line-height: 1.15; letter-spacing: -.02em; margin: 0; }
+h1, h2, h3 { line-height: 1.15; letter-spacing: -.02em; margin: 0; font-weight: 550; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: var(--gutter); top: 8px; z-index: 10; background: var(--bg); padding: 6px 10px; }
 
@@ -102,6 +126,8 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -.02em; margin: 0; }
   font-size: 14px;
 }
 .site-footer p { margin: 0; }
+.site-footer p a { text-decoration: none; }
+.site-footer p a:hover { color: var(--accent); }
 
 .pills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .pills a {
@@ -229,7 +255,7 @@ body.lb-lock { overflow: hidden; }
 }
 @media (min-width: 720px) { .post-list a { grid-template-columns: 130px 1fr; } .post-list .excerpt { grid-column: 2; } }
 .post-list time { color: var(--muted); font: 13px/2 var(--mono); }
-.post-list .title { font-size: 21px; font-weight: 600; letter-spacing: -.01em; }
+.post-list .title { font-size: 21px; font-weight: 550; letter-spacing: -.01em; }
 .post-list .excerpt { color: var(--muted); font-size: 16px; }
 .post-list a:hover .title { color: var(--accent); }
 .post-list .tags { display: flex; flex-wrap: wrap; gap: 4px 12px; color: var(--muted); font: 12px/1.6 var(--mono); margin-top: 6px; }
@@ -247,7 +273,8 @@ body.lb-lock { overflow: hidden; }
 .post-cover { margin: 0 0 40px; }
 .post-cover img { border-radius: 6px; }
 
-.prose { font: 19px/1.75 var(--serif); }
+.prose { font: 450 19.5px/1.75 var(--serif); }
+.prose strong, .prose b { font-weight: 600; }
 .prose > * { margin: 0 0 1.2em; }
 .prose h2, .prose h3 { font-family: var(--sans); margin: 1.8em 0 .6em; }
 .prose h2 { font-size: 26px; }
@@ -261,6 +288,10 @@ body.lb-lock { overflow: hidden; }
 .prose code { font: .85em var(--mono); background: var(--bg-raised); padding: 2px 5px; border-radius: 4px; }
 .prose pre { background: var(--bg-raised); padding: 16px; border-radius: 6px; overflow-x: auto; }
 .prose pre code { background: none; padding: 0; }
+
+.legal { max-width: var(--narrow); padding-bottom: 48px; font-size: 18px; }
+.legal > h2:first-child { margin-top: 0; }
+.legal h2 { font-size: 21px; }
 
 .post-nav { display: flex; justify-content: space-between; gap: 24px; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
 .post-nav a { text-decoration: none; max-width: 48%; font-weight: 600; }
