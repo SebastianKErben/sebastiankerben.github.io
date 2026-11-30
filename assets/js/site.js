@@ -18,3 +18,12 @@ document.querySelectorAll('a[href^="http"]').forEach(function (a) {
   ['noopener', 'noreferrer'].forEach(function (r) { if (rel.indexOf(r) === -1) rel.push(r); });
   a.setAttribute('rel', rel.join(' '));
 });
+
+// 3. Thin line under the sticky header once the page is scrolled.
+(function () {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  function update() { header.classList.toggle('is-scrolled', window.scrollY > 4); }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
