@@ -8,5 +8,6 @@
     {% assign path = page.url %}
     <a href="{{ '/photography/' | relative_url }}"{% if path contains '/photography/' %} aria-current="page"{% endif %}>Photography</a>
     <a href="{{ '/writing/' | relative_url }}"{% if path contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+    <a href="{{ '/contact/' | relative_url }}"{% if path contains '/contact/' %} aria-current="page"{% endif %}>Contact</a>
   </nav>
 </header>

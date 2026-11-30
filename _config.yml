@@ -8,6 +8,16 @@ author:
   name: Sebastian K. Erben
 logo: /avatar.png
 
+# Contact details for the Contact, Imprint and Privacy pages.
+# Fill these in before publishing; empty fields show a visible placeholder.
+contact:
+  email: "contact@sebastiankerben.com"
+  phone: "+49 151 10764472"
+  street: "Europaring 90"
+  city: "53757 Sankt Augustin"
+  country: "Germany"
+  state: "Bayern"
+
 # Profiles shown in the footer
 social:
   instagram: https://www.instagram.com/sebastian.k.erben/

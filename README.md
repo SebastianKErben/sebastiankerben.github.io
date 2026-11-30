@@ -55,3 +55,7 @@ LC_ALL=en_US.UTF-8 /opt/homebrew/opt/ruby@3.3/bin/bundle exec jekyll serve
 ```
 
 Then open http://localhost:4000.
+
+## Contact, Imprint, Privacy
+
+Your e-mail, address and federal state live under `contact:` in `_config.yml`. The Contact, Imprint and Privacy pages read them from there. Empty fields show up as red `[placeholders]`, so fill them in before publishing. After changing `_config.yml`, restart `jekyll serve`.
