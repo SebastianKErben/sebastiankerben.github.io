@@ -21,7 +21,7 @@ The easiest way to reach me is by e-mail. I usually reply within a few days.
 
 ## Commissions
 
-I'm open to photography commissions such as portraits, events and editorial work, as well as requests for prints or licensing existing photos. To give you a useful answer quickly, it helps to mention:
+I'm open to photography commissions as well as requests for prints or licensing existing photos. To give you a useful answer quickly, it helps to mention:
 
 - what it's about and what the photos are for
 - date or timeframe and location
