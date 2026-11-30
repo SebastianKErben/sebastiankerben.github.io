@@ -13,6 +13,7 @@ Create `_posts/YYYY-MM-DD-short-title.md`:
 title: "My essay"
 subtitle: "Optional one-line teaser"
 lang: de        # optional, for German posts
+tags: [essay, travel]   # optional, posts can be filtered by tag on /writing/
 ---
 
 Text in Markdown…

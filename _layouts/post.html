@@ -10,6 +10,11 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time>
       &middot; {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read
     </p>
+    {% if page.tags.size > 0 %}
+    <ul class="pills post-tags" aria-label="Tags">
+      {% for tag in page.tags %}<li><a href="{{ '/writing/' | relative_url }}?tag={{ tag | slugify }}">#{{ tag }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
   </header>
   {% if page.image %}
   <figure class="post-cover"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}"></figure>

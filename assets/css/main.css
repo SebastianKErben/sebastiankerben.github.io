@@ -232,6 +232,15 @@ body.lb-lock { overflow: hidden; }
 .post-list .title { font-size: 21px; font-weight: 600; letter-spacing: -.01em; }
 .post-list .excerpt { color: var(--muted); font-size: 16px; }
 .post-list a:hover .title { color: var(--accent); }
+.post-list .tags { display: flex; flex-wrap: wrap; gap: 4px 12px; color: var(--muted); font: 12px/1.6 var(--mono); margin-top: 6px; }
+@media (min-width: 720px) { .post-list .tags { grid-column: 2; } }
+
+.tag-filter { margin: 0 0 28px; }
+.tag-filter small { color: var(--muted); font: 11px var(--mono); margin-left: 4px; }
+.tag-filter a[aria-current] { border-color: var(--accent); color: var(--accent); }
+.tag-filter a[aria-current] small { color: inherit; }
+.post-tags { margin-top: 18px; }
+.post-tags a { padding: 4px 12px; font: 13px var(--mono); color: var(--muted); }
 
 .post-head { padding: 48px 0 32px; }
 .post-head h1 { font-size: clamp(32px, 6vw, 48px); }
