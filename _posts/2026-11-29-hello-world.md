@@ -1,6 +1,7 @@
 ---
 title: "Hello, world (again)"
 subtitle: "A sample post showing how writing works on this site. Replace or delete it."
+tags: [meta, essay]
 ---
 
 This is a sample post. Every text on this site is a Markdown file in the `_posts` folder, named like `2026-11-29-my-title.md`. Write it, commit it, push it – GitHub builds the page automatically.

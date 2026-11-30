@@ -1,0 +1,5 @@
+{% comment %}
+  Spam-resistant e-mail link built from site.contact.email.
+  The address is split in the HTML and assembled by assets/js/site.js.
+  Usage: include email.html [label="Write me"] [class="button"] [subject="…"] [body="…"]
+{% endcomment %}{% assign email_parts = site.contact.email | split: '@' %}{% if email_parts.size == 2 %}<a class="js-email{% if include.class %} {{ include.class }}{% endif %}" href="{{ '/contact/' | relative_url }}" data-u="{{ email_parts[0] }}" data-d="{{ email_parts[1] }}"{% if include.subject %} data-subject="{{ include.subject | escape }}"{% endif %}{% if include.body %} data-body="{{ include.body | escape }}"{% endif %}{% if include.label %} data-label{% endif %}>{% if include.label %}{{ include.label }}{% else %}{{ email_parts[0] }} [at] {{ email_parts[1] }}{% endif %}</a>{% else %}<span class="placeholder">[e-mail address]</span>{% endif %}

@@ -6,7 +6,10 @@
   {% seo %}
   {% feed_meta %}
   <link rel="icon" type="image/png" href="{{ '/avatar.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/schibsted-grotesk.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{% if page.layout == 'post' %}  <link rel="preload" href="{{ '/assets/fonts/newsreader.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{% endif %}  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f3f0ec" media="(prefers-color-scheme: light)">
 </head>
@@ -16,5 +19,6 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
 </html>

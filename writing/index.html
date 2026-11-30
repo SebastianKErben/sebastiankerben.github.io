@@ -3,7 +3,21 @@ title: Writing
 intro: Thoughts, essays and other texts.
 ---
 {% if site.posts.size > 0 %}
+  {% if site.tags.size > 0 %}
+  {% capture tag_csv %}{% for pair in site.tags %}{{ pair[0] }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
+  {% assign tag_names = tag_csv | split: ',' | sort_natural %}
+  <nav class="tag-filter" aria-label="Filter by tag" hidden>
+    <ul class="pills">
+      <li><a href="{{ '/writing/' | relative_url }}" data-tag="" aria-current="true">All</a></li>
+      {% for tag in tag_names %}
+      <li><a href="{{ '/writing/' | relative_url }}?tag={{ tag | slugify }}" data-tag="{{ tag | slugify }}">{{ tag }} <small>{{ site.tags[tag].size }}</small></a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
   {% include post-list.html posts=site.posts %}
+  <p class="empty tag-empty" hidden>No posts with this tag.</p>
+  <script src="{{ '/assets/js/tag-filter.js' | relative_url }}" defer></script>
 {% else %}
   <p class="empty">Nothing here yet.</p>
 {% endif %}
