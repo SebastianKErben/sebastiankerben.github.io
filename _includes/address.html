@@ -1,4 +1,5 @@
 {{ site.author.name }}<br>
-{% assign _v = site.contact.street | default: "" %}{% if _v != "" %}{{ site.contact.street }}{% else %}<span class="placeholder">[street and number]</span>{% endif %}<br>
+{% assign _v = site.contact.postco | default: "" %}{% if _v != "" %}{{ site.contact.postco }}<br>
+{% endif %}{% assign _v = site.contact.street | default: "" %}{% if _v != "" %}{{ site.contact.street }}{% else %}<span class="placeholder">[street and number]</span>{% endif %}<br>
 {% assign _v = site.contact.city | default: "" %}{% if _v != "" %}{{ site.contact.city }}{% else %}<span class="placeholder">[postcode and city]</span>{% endif %}<br>
 {{ site.contact.country }}
